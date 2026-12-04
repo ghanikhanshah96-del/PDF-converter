@@ -319,7 +319,7 @@ export const disclaimerBlocks: ContentBlock[] = [
   },
   {
     "type": "p",
-    "text": "BestFreePDFConverter.com may display advertising, including advertisements delivered by third-party advertising networks such as Google AdSense."
+    "text": "BestFreePDFConverter.com may earn revenue from third-party advertising networks and partners. These third-party vendors may use cookies or similar technologies to display relevant advertisements and measure ad performance."
   },
   {
     "type": "p",

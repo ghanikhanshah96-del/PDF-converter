@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { HomeToolsFilter } from "@/components/HomeToolsFilter";
 import { FAQ } from "@/components/FAQ";
-import { ReviewsSection } from "@/components/ReviewsSection";
 import { homeContent } from "@/lib/content/home";
 import { SITE } from "@/lib/site";
 
@@ -62,7 +61,6 @@ export default function HomePage() {
           <Link href={homeContent.hero.ctaHref} className="btn btn-primary mt-6">
             {homeContent.hero.ctaLabel}
           </Link>
-          <div className="mt-4"><a href="#reviews" className="text-sm font-semibold text-[var(--brand)] underline underline-offset-4">Read user reviews</a></div>
         </div>
       </section>
 
@@ -82,8 +80,6 @@ export default function HomePage() {
         </div>
         <HomeToolsFilter heading="All PDF tools" />
       </section>
-
-      <ReviewsSection />
 
       <section className="bg-white py-12 sm:py-16">
         <div className="site-container">

@@ -1,5 +1,5 @@
 export const SITE = {
-  name: "best free pdf converter",
+  name: "Best Free Pdf Converter",
   domain: "bestfreepdfconverter.com",
   url: "https://bestfreepdfconverter.com",
   tagline:

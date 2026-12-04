@@ -416,7 +416,7 @@ export const editorialBlocks: ContentBlock[] = [
   },
   {
     "type": "p",
-    "text": "BestFreePDFConverter.com may earn revenue from advertising, including platforms such as Google AdSense."
+    "text": "BestFreePDFConverter.com may earn revenue from third-party advertising networks and partners. These third-party vendors may use cookies or similar technologies to display relevant advertisements and measure ad performance."
   },
   {
     "type": "p",

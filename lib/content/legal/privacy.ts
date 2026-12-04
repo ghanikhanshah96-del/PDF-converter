@@ -231,11 +231,7 @@ export const privacyBlocks: ContentBlock[] = [
   },
   {
     "type": "p",
-    "text": "BestFreePDFConverter.com may use **Google AdSense** or another advertising provider to support the operation of the website."
-  },
-  {
-    "type": "p",
-    "text": "If Google AdSense or another advertising service is enabled, third-party vendors may use cookies or similar technologies to:"
+    "text": "BestFreePDFConverter.com may earn revenue from third-party advertising networks and partners. These third-party vendors may use cookies or similar technologies to display relevant advertisements and measure ad performance."
   },
   {
     "type": "ul",

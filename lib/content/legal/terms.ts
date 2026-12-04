@@ -308,15 +308,7 @@ export const termsBlocks: ContentBlock[] = [
   },
   {
     "type": "p",
-    "text": "BestFreePDFConverter.com may display third-party advertisements, including advertising supplied by services such as Google AdSense."
-  },
-  {
-    "type": "p",
-    "text": "The presence of an advertisement does not constitute our endorsement of the advertiser or its products, services, or claims."
-  },
-  {
-    "type": "p",
-    "text": "Any transaction between you and an advertiser is subject to that advertiser's own terms and policies."
+    "text": "BestFreePDFConverter.com may earn revenue from third-party advertising networks and partners. These third-party vendors may use cookies or similar technologies to display relevant advertisements and measure ad performance."
   },
   {
     "type": "h2",
