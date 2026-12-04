@@ -425,9 +425,15 @@ export function ContentPage({
             {eyebrow}
           </p>
         )}
-        <h1 className="mt-1 font-display text-[clamp(1.5rem,4.5vw,2.25rem)] font-bold leading-tight text-[var(--ink)]">
-          {title}
-        </h1>
+        {nested ? (
+          <h2 className="mt-1 font-display text-[clamp(1.5rem,4.5vw,2.25rem)] font-bold leading-tight text-[var(--ink)]">
+            {title}
+          </h2>
+        ) : (
+          <h1 className="mt-1 font-display text-[clamp(1.5rem,4.5vw,2.25rem)] font-bold leading-tight text-[var(--ink)]">
+            {title}
+          </h1>
+        )}
         {intro && intro.blocks.length > 0 && (
           <div className="mt-4 border-t border-[var(--line)] pt-1">
             <SectionBody blocks={intro.blocks} />

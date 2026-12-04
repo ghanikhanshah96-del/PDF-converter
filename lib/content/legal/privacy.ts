@@ -10,7 +10,7 @@ export const privacyTitle = "Privacy Policy";
 export const privacyBlocks: ContentBlock[] = [
   {
     "type": "meta",
-    "text": "Last updated: October 7, 2026"
+    "text": "Last updated: December 2026"
   },
   {
     "type": "lead",
