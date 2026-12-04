@@ -226,8 +226,8 @@ export const privacyBlocks: ContentBlock[] = [
   },
   {
     "type": "h2",
-    "id": "google-adsense-and-advertising",
-    "text": "Google AdSense and Advertising"
+    "id": "advertising",
+    "text": "Advertising"
   },
   {
     "type": "p",
