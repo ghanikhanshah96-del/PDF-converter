@@ -130,7 +130,7 @@ export default function WysiwygEditor({
       ],
       toolbar: kitchenSink ? `${toolbar1} | ${toolbar2}` : toolbar1,
       block_formats:
-        "Paragraph=p; Heading 1=h1; Heading 2=h2; Heading 3=h3; Heading 4=h4; Preformatted=pre",
+        "Paragraph=p; Heading 2=h2; Heading 3=h3; Heading 4=h4; Preformatted=pre",
       base_url: "/tinymce",
       suffix: ".min",
       skin_url: "/tinymce/skins/ui/oxide",

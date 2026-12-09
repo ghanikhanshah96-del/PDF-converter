@@ -53,7 +53,8 @@ export function markdownToEditorHtml(content: string): string {
     if (h1) {
       flushParagraph();
       closeList();
-      html.push(`<h1>${inlineFormat(h1[1])}</h1>`);
+      // Article page already has an H1 title; body headings start at H2.
+      html.push(`<h2>${inlineFormat(h1[1])}</h2>`);
       continue;
     }
 
@@ -149,5 +150,8 @@ export function normalizePublishedArticleHtml(html: string): string {
     .replace(/<p\b([^>]*)>(?:\s|&nbsp;|\u00a0|<br\s*\/?>)*<\/p>/gi,
       (paragraph, attributes: string) => /\b(?:id|name)\s*=/i.test(attributes) ? paragraph : "")
     .replace(/<table\b(?:[^>"']|"[^"]*"|'[^']*')*>|<\/table\s*>/gi,
-      tag => /^<\//.test(tag) ? `${tag}</div>` : `<div class="cms-table-scroll">${tag}`);
+      tag => /^<\//.test(tag) ? `${tag}</div>` : `<div class="cms-table-scroll">${tag}`)
+    // Blog pages already render the post title as H1; demote body H1s to H2.
+    .replace(/<\/?h1\b([^>]*)>/gi, (tag, attributes: string = "") =>
+      tag.startsWith("</") ? "</h2>" : `<h2${attributes}>`);
 }
