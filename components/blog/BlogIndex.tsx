@@ -16,6 +16,8 @@ type Article = {
   coverImageAlt?: string;
 };
 
+const PAGE_SIZE = 12;
+
 function ArticleImage({ src, alt, priority }: { src: string; alt: string; priority: boolean }) {
   const [failed, setFailed] = useState(false);
   const image = failed ? "/blog/bestfreepdfconverter-docx-to-pdf-process.svg" : src;
@@ -31,7 +33,7 @@ function ArticleImage({ src, alt, priority }: { src: string; alt: string; priori
 export function BlogIndex({ posts }: { posts: Article[] }) {
   const [category, setCategory] = useState("All");
   const [search, setSearch] = useState("");
-  const [visible, setVisible] = useState(12);
+  const [visible, setVisible] = useState(PAGE_SIZE);
   const categories = ["All", ...new Set(posts.map(post => post.category).filter(Boolean))];
   const query = search.trim().toLowerCase();
   const filtered = posts.filter(post => (category === "All" || post.category === category) &&
@@ -40,7 +42,7 @@ export function BlogIndex({ posts }: { posts: Article[] }) {
   return <>
     <div className="flex flex-wrap gap-2" aria-label="Filter articles by category">
       {categories.map(item => <button key={item} type="button" aria-pressed={category === item}
-        onClick={() => { setCategory(item); setVisible(12); }}
+        onClick={() => { setCategory(item); setVisible(PAGE_SIZE); }}
         className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${category === item ? "border-[var(--brand)] bg-[var(--brand)] text-white" : "border-[var(--line)] bg-white text-[var(--ink-muted)] hover:text-[var(--brand)]"}`}>
         {item}
       </button>)}
@@ -49,7 +51,7 @@ export function BlogIndex({ posts }: { posts: Article[] }) {
       <label className="block sm:w-80">
         <span className="sr-only">Search articles</span>
         <input type="search" value={search} placeholder="Search articles…"
-          onChange={event => { setSearch(event.target.value); setVisible(12); }}
+          onChange={event => { setSearch(event.target.value); setVisible(PAGE_SIZE); }}
           className="w-full rounded-lg border border-[var(--line)] bg-white px-4 py-3 text-sm focus-visible:outline-2 focus-visible:outline-[var(--brand)]" />
       </label>
       <p role="status" className="text-sm text-[var(--ink-muted)]">{filtered.length} {filtered.length === 1 ? "article" : "articles"} found</p>
@@ -76,6 +78,28 @@ export function BlogIndex({ posts }: { posts: Article[] }) {
         </li>;
       })}
     </ul> : <p className="py-16 text-center text-[var(--ink-muted)]">No articles match your search.</p>}
-    {filtered.length > visible && <div className="mt-10 text-center"><button type="button" onClick={() => setVisible(count => count + 12)} className="btn btn-secondary">Load more articles</button></div>}
+    {filtered.length > visible && <div className="mt-10 text-center"><button type="button" onClick={() => setVisible(count => count + PAGE_SIZE)} className="btn btn-secondary">Load more articles</button></div>}
+
+    {/* Always-rendered crawlable index so every published article is discoverable without JS. */}
+    <nav className="mt-12 border-t border-[var(--line)] pt-8" aria-label="All published PDF guides">
+      <h2 className="font-display text-lg font-bold text-[var(--ink)]">
+        All published PDF guides
+      </h2>
+      <p className="mt-1 text-sm text-[var(--ink-muted)]">
+        Complete article index for browsing and discovery.
+      </p>
+      <ul className="mt-4 columns-1 gap-x-8 sm:columns-2 lg:columns-3">
+        {posts.map((post) => (
+          <li key={`index-${post.slug}`} className="mb-2 break-inside-avoid">
+            <Link
+              href={post.href}
+              className="text-sm font-medium text-[var(--ink)] underline-offset-2 hover:text-[var(--brand)] hover:underline"
+            >
+              {post.title}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   </>;
 }

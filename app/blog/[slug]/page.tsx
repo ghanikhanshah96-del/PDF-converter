@@ -12,6 +12,7 @@ import { OpenPdfInWordArticle } from "@/components/blog/OpenPdfInWordArticle";
 import { CompressPdfInWindowsArticle } from "@/components/blog/CompressPdfInWindowsArticle";
 import { SavePdfAsJpegArticle } from "@/components/blog/SavePdfAsJpegArticle";
 import { SplitPdfArticle } from "@/components/blog/SplitPdfArticle";
+import { RelatedArticles } from "@/components/blog/RelatedArticles";
 import {
   getBlogCoverImageSrc,
   getBlogPostBySlug,
@@ -195,6 +196,7 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
 
       <div className="site-container pb-16">
         {StaticArticle ? <StaticArticle /> : <CmsArticleBody post={post} />}
+        <RelatedArticles slug={slug} />
       </div>
     </article>
   );

@@ -109,7 +109,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "Yes. The tool works through a modern web browser on mobile devices, tablets, and computers."
           }
     ],
-    related: ["word-to-pdf","pdf-to-excel","pdf-to-jpg"],
+    related: ["word-to-pdf", "edit-pdf", "compress-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["pdf to word converter online","pdf to word converter free download","convert pdf to word free","free online pdf to word converter","pdf to docx converter free"],
@@ -157,7 +157,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "A current Chrome, Edge, or Firefox on a computer is the reliable choice. The document engine is a large download and needs several hundred megabytes of memory, so some phones will fail to finish."
           }
     ],
-    related: ["pdf-to-word","compress-pdf","merge-pdf"],
+    related: ["pdf-to-word", "merge-pdf", "protect-pdf"],
     accept: "application/vnd.openxmlformats-officedocument.wordprocessingml.document,.docx",
     multiple: false,
     keywords: ["word to pdf converter online","convert word to pdf free","free online word to pdf converter","docx to pdf converter free","convert docx to pdf in browser"],
@@ -214,7 +214,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "A proper PDF merger combines documents without reducing the quality of text or images."
           }
     ],
-    related: ["split-pdf","compress-pdf","rotate-pdf"],
+    related: ["split-pdf", "compress-pdf", "rotate-pdf", "view-pdf"],
     accept: "application/pdf,.pdf",
     multiple: true,
     keywords: ["merge pdf files free online","combine pdf files online","pdf merger online free","merge multiple pdf files","combine pdf documents into one"],
@@ -271,7 +271,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "No. Splitting normally keeps the original page quality, including text and images."
           }
     ],
-    related: ["merge-pdf","rotate-pdf","compress-pdf"],
+    related: ["merge-pdf", "compress-pdf", "rotate-pdf", "view-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["split pdf documents online free","split pdf files online","pdf splitter online free","extract pages from pdf online","separate pdf pages free"],
@@ -328,7 +328,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "Using a PDF compression tool is one of the easiest ways to reduce file size while keeping the document usable."
           }
     ],
-    related: ["merge-pdf","pdf-to-jpg","jpg-to-pdf"],
+    related: ["merge-pdf", "split-pdf", "pdf-to-jpg"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["compress pdf document free","compress pdf online free","reduce pdf file size free","pdf compressor online","shrink pdf size online"],
@@ -385,7 +385,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "Yes. JPG files can be used in websites, presentations, documents, social media, and other image-supported platforms."
           }
     ],
-    related: ["jpg-to-pdf","compress-pdf","pdf-to-word"],
+    related: ["jpg-to-pdf", "split-pdf", "compress-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["pdf to jpg converter free online","convert pdf to jpg online","pdf to jpeg converter free","convert pdf pages to images","pdf to image converter online"],
@@ -442,7 +442,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "Yes. The converter works on smartphones, tablets, and desktop devices."
           }
     ],
-    related: ["pdf-to-jpg","merge-pdf","compress-pdf"],
+    related: ["pdf-to-jpg", "merge-pdf", "rotate-pdf", "compress-pdf"],
     accept: "image/jpeg,image/jpg,image/png,image/webp,.jpg,.jpeg,.png,.webp",
     multiple: true,
     keywords: ["jpg to pdf converter online free","convert jpg to pdf free","jpg images to pdf converter","convert multiple jpg to pdf","image to pdf converter online","jpeg to pdf converter free"],
@@ -499,7 +499,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "A PDF reader is mainly used for viewing files, while a PDF editor allows you to make changes to the document."
           }
     ],
-    related: ["sign-pdf","rotate-pdf","merge-pdf"],
+    related: ["sign-pdf", "pdf-to-word", "rotate-pdf", "view-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["online pdf editor free","free pdf editor online","edit pdf file online","edit pdf document free","pdf editor without download","add text to pdf online free"],
@@ -556,7 +556,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "The original file remains unchanged unless you replace it. It is recommended to keep a backup copy."
           }
     ],
-    related: ["protect-pdf","sign-pdf","compress-pdf"],
+    related: ["protect-pdf", "edit-pdf", "view-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["how to remove password from pdf","how do i remove a password from a pdf","remove password from pdf","unlock password protected pdf","pdf unlock tool online","remove pdf security free"],
@@ -613,7 +613,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "A signed PDF can still have different editing options depending on how the signature was applied and document restrictions."
           }
     ],
-    related: ["edit-pdf","protect-pdf","merge-pdf"],
+    related: ["edit-pdf", "protect-pdf", "view-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["sign pdf online","add signature to pdf online free","electronic signature pdf","esign pdf online free","free pdf signer online","how to sign a pdf document","create digital signature for pdf"],
@@ -670,7 +670,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "PDF files are mainly designed for sharing and viewing. For major changes, edit the original Excel file or use a PDF editor."
           }
     ],
-    related: ["pdf-to-excel","word-to-pdf","jpg-to-pdf"],
+    related: ["pdf-to-excel", "merge-pdf", "protect-pdf", "compress-pdf"],
     accept: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,.xlsx",
     multiple: false,
     keywords: ["excel to pdf converter online","convert excel to pdf free","xlsx to pdf converter","convert excel spreadsheet to pdf","excel file to pdf converter","free excel to pdf converter online"],
@@ -727,7 +727,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "Yes. After conversion, you can edit, filter, sort, and analyze the spreadsheet data."
           }
     ],
-    related: ["excel-to-pdf","pdf-to-word","pdf-to-jpg"],
+    related: ["excel-to-pdf", "pdf-to-word", "split-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["pdf to excel converter online","convert pdf to excel free","pdf to xlsx converter","how to convert pdf to excel","convert pdf table to excel","pdf to spreadsheet converter","extract data from pdf to excel"],
@@ -784,7 +784,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "PDF pages may appear sideways because of incorrect scanning, document creation settings, or page orientation issues."
           }
     ],
-    related: ["split-pdf","merge-pdf","edit-pdf"],
+    related: ["edit-pdf", "split-pdf", "merge-pdf"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: ["rotate pdf document online","rotate pdf pages online free","rotate PDF file free","change PDF page orientation online","turn PDF pages clockwise","PDF page rotator online","rotate PDF pages and save"],
@@ -841,7 +841,7 @@ export const tools: ToolDefinition[] = [
                 "answer": "Use our PDF Password Remover tool with the correct password to create an unlocked copy."
           }
     ],
-    related: ["pdf-password-remover","sign-pdf","edit-pdf"],
+    related: ["pdf-password-remover", "sign-pdf"],
     accept: "application/pdf,.pdf",
     multiple: true,
     keywords: ["protect pdf online free","password protect pdf online","lock pdf with password","secure pdf file online","encrypt pdf browser","add password to pdf free"],
@@ -887,7 +887,7 @@ export const tools: ToolDefinition[] = [
         answer: "Yes. You can view PDFs without creating an account.",
       },
     ],
-    related: ["merge-pdf", "split-pdf", "edit-pdf"],
+    related: ["edit-pdf", "rotate-pdf", "split-pdf", "pdf-to-word"],
     accept: "application/pdf,.pdf",
     multiple: false,
     keywords: [

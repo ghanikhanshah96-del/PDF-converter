@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HomeToolsFilter } from "@/components/HomeToolsFilter";
+import { HomeLatestGuides } from "@/components/HomeLatestGuides";
 import { FAQ } from "@/components/FAQ";
 import { homeContent } from "@/lib/content/home";
 import { SITE } from "@/lib/site";
@@ -80,6 +81,8 @@ export default function HomePage() {
         </div>
         <HomeToolsFilter heading="All PDF tools" />
       </section>
+
+      <HomeLatestGuides />
 
       <section className="bg-white py-12 sm:py-16">
         <div className="site-container">

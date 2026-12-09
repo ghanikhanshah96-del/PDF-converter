@@ -55,7 +55,7 @@ export type ToolLayout = {
 export const defaultToolLayout: ToolLayout = {
   name: "workspace-first-classic",
   hero: "standard",
-  blocks: ["hero", "privacy", "workspace", "howto", "seo", "faq"],
+  blocks: ["hero", "privacy", "workspace", "howto", "seo", "faq", "related"],
   howTo: "numbered-cards",
   seoSkin: "classic",
   seoOrder: "as-is",

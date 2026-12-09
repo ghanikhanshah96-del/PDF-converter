@@ -34,9 +34,8 @@ export function HomeToolsFilter({
   const [active, setActive] = useState<ActiveCategory>("all");
 
   const visibleTools = useMemo(() => {
-    // Temporarily hide Edit PDF from the website's tool listing.
     return tools.filter(
-      (tool) => tool.id !== "edit-pdf" && (active === "all" || tool.category === active),
+      (tool) => active === "all" || tool.category === active,
     );
   }, [active]);
 

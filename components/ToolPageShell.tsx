@@ -5,6 +5,8 @@ import { SITE } from "@/lib/site";
 import { getToolPage } from "@/lib/content/getToolPage";
 import { getToolLayout, type BlockId } from "@/lib/content/toolLayouts";
 import { PrivacyCallout } from "@/components/PrivacyCallout";
+import { RelatedGuides } from "@/components/RelatedGuides";
+import { RelatedTools } from "@/components/RelatedTools";
 import { ToolJsonLd } from "@/components/ToolJsonLd";
 import { ToolSeoSections } from "@/components/ToolSeoSections";
 import { ToolHowTo } from "@/components/ToolHowTo";
@@ -105,17 +107,16 @@ function HeroBlock({
 }
 
 /** Always put the upload workspace near the top, after hero + privacy. */
-function normalizeBlocks(
-  blocks: BlockId[],
-): Exclude<BlockId, "related">[] {
+function normalizeBlocks(blocks: BlockId[]): BlockId[] {
   const rest = blocks.filter(
-    (id): id is Exclude<BlockId, "related" | "hero" | "privacy" | "workspace"> =>
+    (id): id is Exclude<BlockId, "hero" | "privacy" | "workspace" | "related"> =>
       id !== "hero" &&
       id !== "privacy" &&
       id !== "workspace" &&
       id !== "related",
   );
-  return ["hero", "privacy", "workspace", ...rest];
+  // Related tools/guides always render last for consistent internal linking.
+  return ["hero", "privacy", "workspace", ...rest, "related"];
 }
 
 export async function ToolPageShell({
@@ -131,7 +132,7 @@ export async function ToolPageShell({
   const layout = getToolLayout(tool.id);
   const blocksOrder = normalizeBlocks(layout.blocks);
 
-  const blocks: Record<Exclude<BlockId, "related">, ReactNode> = {
+  const blocks: Record<BlockId, ReactNode> = {
     hero: <HeroBlock tool={tool} variant={layout.hero} />,
     privacy: (
       <>
@@ -174,6 +175,12 @@ export async function ToolPageShell({
         heading={`${tool.name} FAQs`}
         variant={layout.faq}
       />
+    ),
+    related: (
+      <>
+        <RelatedTools tool={tool} variant={layout.related} />
+        <RelatedGuides toolId={tool.id} />
+      </>
     ),
   };
 
